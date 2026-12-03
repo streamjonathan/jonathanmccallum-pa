@@ -29,8 +29,8 @@ description: "ਯਿਸੂ ਨੇ ਕਿਹਾ, 'ਜਾਓ! ਜਿਵੇਂ ਤ�
 
 ਹੋਰ ਪੜ੍ਹੋ:
 
+- [ਸੂਬੇਦਾਰ ਦਾ ਨੌਕਰ: ਸਿਰਫ਼ ਇੱਕ ਸ਼ਬਦ ਕਹਿ ਦਿਓ — Matthew 8:5-13](https://jonathanmccallum-pa.pages.dev/2026/11/24/the-centurions-servant/)
 - [ਕਨਾਨੀ ਔਰਤ: ਕੁੱਤੇ ਵੀ ਚੂਰ-ਚੂਰ ਖਾਂਦੇ ਹਨ](https://jonathanmccallum-pa.pages.dev/2026/11/24/the-canaanite-woman/)
 - [ਸੇਵਕ ਰਾਜਾ — ਉਸ ਨੇ ਉਨ੍ਹਾਂ ਦੇ ਪੈਰ ਧੋਤੇ](https://jonathanmccallum-pa.pages.dev/2026/11/24/the-servant-king/)
 - [ਨਿਰਦਈ ਨੌਕਰ: ਬਹੁਤ ਮਾਫ਼ੀ ਮਿਲੀ, ਥੋੜ੍ਹੀ ਦਿੱਤੀ](https://jonathanmccallum-pa.pages.dev/2026/11/24/the-unforgiving-servant/)
 - [ਛੱਤ ਤੋਂ ਉਤਾਰਿਆ ਗਿਆ ਅਧਰੰਗ ਦਾ ਮਰੀਜ਼: ਉਹਨਾਂ ਨੇ ਉਸ ਨੂੰ ਹੇਠਾਂ ਉਤਾਰਿਆ](https://jonathanmccallum-pa.pages.dev/2026/11/24/the-paralysed-man-through-the-roof/)
-- [ਕੋੜ੍ਹੀ ਠੀਕ ਹੋਇਆ: ਮੈਂ ਚਾਹੁੰਦਾ ਹਾਂ](https://jonathanmccallum-pa.pages.dev/2026/11/24/the-leper-healed/)
